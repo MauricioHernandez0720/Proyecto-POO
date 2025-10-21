@@ -91,31 +91,14 @@ Encapsulamiento: mediante el uso de getters y setters.
 Abstracción: a través de las clases abstractas Vehiculo, Terrestre y Aereo.
 
 8. Ejemplo de uso
-===============================
-       MOVI-EXPRESS
-===============================
-1. Cotizar envío
-2. Ver historial de cotizaciones
-3. Salir
-Seleccione una opción: 1
 
-Ingrese su nombre: Mauricio
-Ingrese la distancia del envío (km): 250
-Ingrese el peso de la carga (kg): 80
+<img width="401" height="321" alt="image" src="https://github.com/user-attachments/assets/b74391b4-f851-4e0c-9d03-610a235f8ab9" />
+
 
 
 El programa mostrará:
 
-=====================================
-         COTIZACIÓN DE VEHÍCULOS
-=====================================
-N   Vehículo     Capacidad (kg)   Costo estimado ($)   Tiempo estimado (h)
----------------------------------------------------------------------------
-1   Auto         500.0            155000.00            2.78
-2   Moto         50.0             Excede carga         -
-3   Camion       12000.0          37000.00             3.85
-4   Dron         10.0             Excede carga         -
----------------------------------------------------------------------------
+<img width="766" height="286" alt="image" src="https://github.com/user-attachments/assets/fdadc47c-c975-4d11-994d-d8c0d2cb9fe0" />
 
 
 Luego el usuario elige un número de vehículo para confirmar y el sistema guarda la cotización.
@@ -124,14 +107,5 @@ Luego el usuario elige un número de vehículo para confirmar y el sistema guard
 
 Ejemplo de una entrada en cotizaciones.txt:
 
-=============================
-   Cotización registrada
-=============================
-Fecha y hora: 2025-10-20 14:25:41
-Usuario: Mauricio
-Vehículo: Camion
-Distancia: 250 km
-Carga: 80 kg
-Costo total: $37000.00
-Tiempo estimado: 3.85 horas
-----------------------------------------
+<img width="443" height="320" alt="image" src="https://github.com/user-attachments/assets/0fc5b9d8-24dc-4528-a085-e1cebf4c1ae1" />
+
